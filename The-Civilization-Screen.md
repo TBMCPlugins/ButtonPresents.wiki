@@ -10,7 +10,7 @@ The **Player View** is the Minecraft experience: chop wood, fight creepers, buil
 
 The **Civilization View** is a top-down perspective of the world, similar to PangeanPowers' [world map](http://i.imgur.com/3c80sXn.jpg). Through a website written by the developers, users can claim territory, research technology, expand territory and declare war.
 
-The Player View influences the Civilization View, by __player action__. Players can become "Legends" of their Civilization, by donating resources, defeating boss monsters, building monuments, and turning the tide of wars. Similarly, the Civilization View influences the players, by giving enchanted items, new superpowers, flight, and armies to command.
+The Player View influences the Civilization View, by _player action_. Players can become "Legends" of their Civilization, by donating resources, defeating boss monsters, building monuments, and turning the tide of wars. Similarly, the Civilization View influences the players, by giving enchanted items, new superpowers, flight, and armies to command.
 
 Fundamentally, the Civilization View aims to bring an air of grandeur and size to player action, so that one person can feel like a million.
 
