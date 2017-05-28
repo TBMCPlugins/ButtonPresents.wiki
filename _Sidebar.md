@@ -1,4 +1,6 @@
-## The Civilization Screen
+### The Civilization Screen
+
+***
 
 ### [Introduction](https://github.com/TBMCPlugins/ButtonPresents/wiki/The-Civilization-Screen)
 
