@@ -1,0 +1,1 @@
+<div style="text-align:center"><img src ="http://www.ultracatan.com/gfx/resource-cards.png" /></div>
