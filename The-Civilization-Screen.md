@@ -6,7 +6,7 @@ The **Civilization Screen** breaks game-play into two user experiences:
  * The Player View
  * The Civilization View
 
-The **Player View** is the Minecraft experience: chop wood, fight creepers, build houses, and PvP.
+The **Player View** is the Minecraft experience: punch wood, fight creepers, build houses, and PvP.
 
 The **Civilization View** is a top-down perspective of the world, similar to PangeanPowers' [world map](http://i.imgur.com/3c80sXn.jpg). Through a website written by the developers, users can claim territory, research technology, expand territory and declare war.
 
