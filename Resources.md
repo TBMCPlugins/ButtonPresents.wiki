@@ -39,3 +39,17 @@ The Selective Famine cuts off a specific resource. When a Wheat Famine occurs, a
 
 <h3> Competitive Famine - The Prisoner's Dilemma</h3>
 <h3> Destructive Famine - The Reset</h3>
+<br />
+Sometimes, you just need people to <strong><em>die.</em></strong>
+<br />
+<br />
+Whether it's an abundance of small civilizations crowding up a space or abandoned civilizations keeping their hold on the land, sometimes, you just need empires to fall, and land to be reclaimed.
+<br />
+<br />
+In this famine, <em>multiple</em> resources can be removed, starving out civilizations. This results in claim boundaries being reduced, powers being removed, players getting restless, and anarchy exploding onto the server. Consider it this civilization's method of performing a "map reset".
+<br />
+<br />
+This famine is <strong>dangerous</strong> by design, and <strong>damaging</strong>. Whenever possible, it should be avoided. Competitive and Selective Famines, should be instead whenever possible, and care <em>must</em> be taken to ensure that Competitive and Selective Famines don't spiral out of control into a destructive one.
+<br />
+<br />
+Wildfires tear through the land, laying waste to all. They are a destructive force. But wildfires clear the canopy, allowing new trees and vegetation to grow from the ashes of their ancestors. In the same way, a destructive famine is... destructive. But from the ashes of old civilizations, new ones will be able to rise.
