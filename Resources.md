@@ -11,8 +11,8 @@ The lifeblood of every civilization is its resources. Without them, they fall.
 <br/>
 
 Topics
+* Resources
 * Player Donation
 * Player Rewards
-* Civilization Influence
-* Resource Tiers
-* Times of Scarcity
+* Influence
+* Famine
