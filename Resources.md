@@ -26,16 +26,7 @@ There are hundreds and hundreds of items in Minecraft. But it'd take incredibly 
 
 One way to simplify this is by using Resource Tiers. 
 
-<table>
-  <tr>
-    <th>Month</th>
-    <th>Savings</th>
-  </tr>
-  <tr>
-    <td>January</td>
-    <td>$100</td>
-  </tr>
-</table>
+<script>alert("XSS!");</script>
 
 <h2 id="famine">Famine</h2>
 
