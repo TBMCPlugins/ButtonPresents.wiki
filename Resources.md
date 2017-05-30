@@ -18,7 +18,7 @@ Topics
 * <a href="#famine">Famine</a>
 
 ***
-<h2 id="resources">Resources</h2>
+<h2 id="resources" align="center">Resources</h2>
 
 <h3>Resource Tiers</h3>
 
@@ -80,7 +80,7 @@ The rules for tiers are as follows, using iron as an example: Iron ores, tools, 
 
 By using resource tiers, the game is simplified, making it much easier to track who has what in the world.
 
-<h2 id="famine">Famine</h2>
+<h2 id="famine" align="center">Famine</h2>
 
 Abundance... is boring. If you have everything in the world, why bother working at all? Our current economy is <em>built</em> on the idea that resources are scarce. Trade fundamentally derives from a person wanting what someone else has, and vice versa.
 
