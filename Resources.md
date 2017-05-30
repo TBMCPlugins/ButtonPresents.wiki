@@ -28,7 +28,7 @@ One way to simplify this is by using Resource Tiers.
 
 <table>
   <tr>
-    <th>#<th>
+    <th>#</th>
     <th>Resource Tier</th>
     <th>Examples</th>
   </tr>
